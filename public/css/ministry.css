@@ -1,0 +1,591 @@
+/* ===== Smooth Image Styling ===== */
+.ministry-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    height: 230px;
+}
+
+.ministry-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease, filter 0.4s ease;
+}
+
+.ministry-card:hover .ministry-image {
+    transform: scale(1.08);
+    filter: brightness(1.05);
+}
+
+/* Badge on Image */
+.ministry-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    z-index: 2;
+}
+
+/* Adjusted Ministry Card Layout */
+.ministry-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.ministry-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.ministry-content {
+    padding: 2rem;
+    flex: 1;
+}
+/* Hero Section */
+.ministries-hero {
+    background: url('../images/ministry.jpg') center center/cover no-repeat;
+    color: white;
+    padding: 10rem 0 4rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.ministries-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, .80);
+    z-index: 1;
+    backdrop-filter: blur(1.5px);
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    animation: fadeInUp 0.8s ease;
+}
+
+.hero-icon {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.hero-subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 2.5rem;
+    opacity: 0.95;
+    line-height: 1.6;
+}
+
+.hero-cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    background: rgba(255,255,255,0.15);
+    padding: 1.5rem 2rem;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.cta-item {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.cta-item i {
+    font-size: 1.3rem;
+}
+
+.cta-divider {
+    width: 2px;
+    height: 30px;
+    background: rgba(255,255,255,0.3);
+}
+
+/* Ministries Section */
+.ministries-section {
+    padding: 4rem 0;
+    background: #ffffff;
+}
+
+.ministries-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2.5rem;
+}
+
+/* Ministry Card */
+.ministry-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.ministry-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* Ministry Header */
+.ministry-header {
+    height: 220px;
+    background: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.ministry-icon {
+    font-size: 5rem;
+    color: rgba(255,255,255,0.3);
+    transition: transform 0.3s ease;
+}
+
+.ministry-card:hover .ministry-icon {
+    transform: scale(1.1);
+}
+
+.ministry-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+/* Ministry Content */
+.ministry-content {
+    padding: 2rem;
+    flex: 1;
+}
+
+.ministry-title {
+    color: var(--primary-color);
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    line-height: 1.3;
+}
+
+.ministry-description {
+    color: #666;
+    line-height: 1.7;
+    font-size: 1.05rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Ministry Details */
+.ministry-details {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.detail-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+    background: #ffffff;
+    border-radius: 10px;
+    border-left: 3px solid var(--primary-color);
+}
+
+.detail-item i {
+    font-size: 1.3rem;
+    color: var(--primary-color);
+    margin-top: 0.2rem;
+}
+
+.detail-item div {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.detail-label {
+    font-size: 0.8rem;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.3rem;
+}
+
+.detail-item strong,
+.detail-item a {
+    color: #333;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.detail-item a {
+    text-decoration: none;
+    color: var(--primary-color);
+    transition: color 0.3s;
+}
+
+.detail-item a:hover {
+    color: var(--secondary-color);
+    text-decoration: underline;
+}
+
+/* Color variations for detail items */
+.detail-item.head {
+    border-left-color: #F4D03F;
+}
+
+.detail-item.head i {
+    color: #F4D03F;
+}
+
+.detail-item.schedule {
+    border-left-color: #F4D03F;
+}
+
+.detail-item.schedule i {
+    color: #F4D03F;
+}
+
+.detail-item.contact {
+    border-left-color: #F4D03F;
+}
+
+.detail-item.contact i {
+    color: #F4D03F;
+}
+
+/* Ministry Footer */
+.ministry-footer {
+    padding: 1.5rem 2rem;
+    background: linear-gradient(135deg, #ffffff 0%, #ffffff 100%);
+    border-top: 2px solid #000000;
+}
+
+.btn-join {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-join:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(74, 144, 226, 0.3);
+}
+
+/* Empty State */
+.empty-state {
+    grid-column: 1/-1;
+    text-align: center;
+    padding: 5rem 2rem;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.empty-icon {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 2rem;
+    font-size: 4rem;
+    color: white;
+}
+
+.empty-state h3 {
+    color: var(--primary-color);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.empty-state p {
+    color: #666;
+    font-size: 1.15rem;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .ministries-grid {
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 992px) {
+    .ministries-hero {
+        padding: 8rem 0 3rem;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.15rem;
+    }
+    
+    .hero-cta {
+        gap: 1.5rem;
+        padding: 1.3rem 1.5rem;
+    }
+    
+    .ministries-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .ministries-hero {
+        padding: 8rem 0 2rem;
+    }
+    
+    .hero-icon {
+        font-size: 3rem;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.05rem;
+        margin-bottom: 2rem;
+    }
+    
+    .hero-cta {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1.2rem;
+    }
+    
+    .cta-divider {
+        width: 100%;
+        height: 2px;
+    }
+    
+    .ministries-section {
+        padding: 3rem 0;
+    }
+    
+    .ministries-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .ministry-header {
+        height: 200px;
+    }
+    
+    .ministry-icon {
+        font-size: 4rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .ministries-hero {
+        padding: 7rem 0 1.5rem;
+    }
+    
+    .hero-icon {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+    
+    .hero-title {
+        font-size: 1.6rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .hero-cta {
+        padding: 1rem;
+    }
+    
+    .cta-item {
+        font-size: 0.9rem;
+    }
+    
+    .cta-item i {
+        font-size: 1.1rem;
+    }
+    
+    .ministries-grid {
+        gap: 1.5rem;
+    }
+    
+    .ministry-header {
+        height: 180px;
+    }
+    
+    .ministry-icon {
+        font-size: 3.5rem;
+    }
+    
+    .ministry-badge {
+        font-size: 0.75rem;
+        padding: 0.4rem 0.8rem;
+        top: 10px;
+        right: 10px;
+    }
+    
+    .ministry-content {
+        padding: 1.5rem;
+    }
+    
+    .ministry-title {
+        font-size: 1.4rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .ministry-description {
+        font-size: 1rem;
+        margin-bottom: 1.2rem;
+    }
+    
+    .ministry-details {
+        gap: 0.8rem;
+    }
+    
+    .detail-item {
+        padding: 0.8rem;
+        gap: 0.8rem;
+    }
+    
+    .detail-item i {
+        font-size: 1.1rem;
+    }
+    
+    .detail-item strong,
+    .detail-item a {
+        font-size: 0.95rem;
+    }
+    
+    .ministry-footer {
+        padding: 1.2rem 1.5rem;
+    }
+    
+    .btn-join {
+        padding: 0.9rem;
+        font-size: 1rem;
+    }
+    
+    .empty-state {
+        padding: 3rem 1.5rem;
+    }
+    
+    .empty-icon {
+        width: 100px;
+        height: 100px;
+        font-size: 3.5rem;
+    }
+    
+    .empty-state h3 {
+        font-size: 1.6rem;
+    }
+    
+    .empty-state p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero-title {
+        font-size: 1.4rem;
+    }
+    
+    .ministry-content {
+        padding: 1.2rem;
+    }
+    
+    .ministry-title {
+        font-size: 1.3rem;
+    }
+}

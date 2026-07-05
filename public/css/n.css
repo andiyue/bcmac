@@ -1,0 +1,745 @@
+/* Hero Section */
+.about-hero {
+    color: white;
+    padding: 10rem 0 4rem;
+    position: relative;
+    overflow: hidden;
+    background: url('../images/about.jpg') center center/cover no-repeat;
+}
+
+.about-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, .80);
+    z-index: 1;
+    backdrop-filter: blur(2px);
+}
+
+.hero-content {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    animation: fadeInUp 0.8s ease;
+}
+
+.hero-icon {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.hero-subtitle {
+    font-size: 1.3rem;
+    opacity: 0.95;
+    line-height: 1.6;
+}
+
+/* About Section - FIXED */
+.about-section {
+    padding: 4rem 0;
+    background: transparent; /* Changed from #f8f9fa and #fff */
+}
+
+.about-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* ========== CONTENT BLOCKS - ENHANCED ========== */
+.content-block {
+    background: #ffffff;
+    padding: 3rem;
+    border-radius: 20px;
+    margin-bottom: 3rem;
+    border: 2px solid #000000;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+}
+
+.content-block::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    transition: left 0.6s ease;
+}
+
+.content-block:hover::before {
+    left: 100%;
+}
+
+.content-block:hover {
+    transform: translateY(-10px) scale(1.01);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    border-color: #000000;
+}
+
+.block-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+.icon-badge {
+    width: 80px;
+    height: 80px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.2rem;
+    flex-shrink: 0;
+    position: relative;
+    transition: all 0.4s ease;
+}
+
+/* Black & White Gradient Styles */
+.icon-badge.history {
+    background: linear-gradient(145deg, #000000, #1a1a1a);
+    color: #ffffff;
+    box-shadow: 
+        0 10px 30px rgba(0, 0, 0, 0.3),
+        inset 0 2px 5px rgba(255, 255, 255, 0.1);
+}
+
+.icon-badge.vision {
+    background: linear-gradient(145deg, #ffffff, #e0e0e0);
+    color: #000000;
+    box-shadow: 
+        0 10px 30px rgba(0, 0, 0, 0.15),
+        inset 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.icon-badge.mission {
+    background: linear-gradient(145deg, #2a2a2a, #000000);
+    color: #ffffff;
+    box-shadow: 
+        0 10px 30px rgba(0, 0, 0, 0.4),
+        inset 0 2px 5px rgba(255, 255, 255, 0.05);
+}
+
+.content-block:hover .icon-badge {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.block-header h2 {
+    color: #000000;
+    font-size: 2rem;
+    font-weight: 900;
+    margin: 0;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.content-block p {
+    line-height: 2;
+    font-size: 1.15rem;
+    color: #333333;
+    margin: 0;
+    position: relative;
+    z-index: 1;
+}
+
+/* ========== LEADERS SECTION - ENHANCED ========== */
+.leaders-carousel-section {
+    margin-top: 5rem;
+    padding: 4rem 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    position: relative;
+}
+
+.leaders-carousel-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        repeating-linear-gradient(
+            90deg,
+            transparent,
+            transparent 100px,
+            rgba(0, 0, 0, 0.01) 100px,
+            rgba(0, 0, 0, 0.01) 200px
+        );
+    pointer-events: none;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 4rem;
+    justify-content: center;
+    position: relative;
+}
+
+.header-line {
+    flex: 1;
+    height: 3px;
+    background: linear-gradient(
+        to right, 
+        transparent, 
+        #000000 20%, 
+        #000000 80%, 
+        transparent
+    );
+    max-width: 250px;
+}
+
+.section-heading {
+    color: #000000;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    white-space: nowrap;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.section-heading i {
+    font-size: 2rem;
+    background: #000000;
+    color: #ffffff;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.leaders-slider-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 80px;
+}
+
+.leaders-slider {
+    overflow: hidden;
+    width: 100%;
+}
+
+.leaders-row {
+    display: flex;
+    gap: 2rem;
+    transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Reset footer grid alignment specifically for about page */
+.footer .footer-content {
+    align-items: start; /* Ensures all columns start at the same top position */
+}
+
+/* Remove extra padding from about section that might cause misalignment */
+.footer .about-section {
+    padding-right: 2rem;
+    padding-top: 0; /* Ensure no top padding */
+}
+
+/* Ensure all footer sections have consistent top alignment */
+.footer .footer-section {
+    padding-top: 0;
+    margin-top: 0;
+}
+
+/* Align footer logo with other section headings */
+.footer .footer-logo {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+}
+
+/* Ensure h3 headings are aligned across all sections */
+.footer .footer-section h3 {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+/* Alternative fix: Force all grid items to start at the same baseline */
+.footer .footer-content > * {
+    align-self: start;
+}
+
+/* If the issue persists, add this to force vertical alignment */
+.footer .about-section,
+.footer .footer-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Ensure footer tagline doesn't push content down */
+.footer .footer-tagline {
+    margin-top: 0;
+}
+
+/* ========== LEADER CARD - ENHANCED ========== */
+.leader-card {
+    background: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 20px;
+    overflow: hidden;
+    flex: 0 0 calc(25% - 1.5rem);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.leader-card::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #000000, #333333, #000000, #333333);
+    border-radius: 20px;
+    opacity: 0;
+    z-index: -1;
+    transition: opacity 0.4s ease;
+    animation: borderMove 3s linear infinite;
+}
+
+@keyframes borderMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.leader-card:hover::before {
+    opacity: 1;
+}
+
+.leader-card:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.leader-avatar {
+    height: 300px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #f0f0f0, #e0e0e0);
+    position: relative;
+}
+
+.leader-avatar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(0, 0, 0, 0.1) 0%,
+        transparent 50%,
+        rgba(255, 255, 255, 0.1) 100%
+    );
+    z-index: 1;
+    pointer-events: none;
+}
+
+.leader-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.5s ease;
+    filter: grayscale(20%);
+}
+
+.leader-card:hover .leader-image {
+    transform: scale(1.1);
+    filter: grayscale(0%);
+}
+
+.leader-content {
+    padding: 2rem;
+    text-align: center;
+    background: #ffffff;
+    position: relative;
+}
+
+.leader-name {
+    font-weight: 900;
+    font-size: 1.5rem;
+    color: #000000;
+    margin-bottom: 0.8rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.leader-role {
+    background: #000000;
+    color: #ffffff;
+    padding: 0.6rem 1.5rem;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    display: inline-block;
+    margin: 0.8rem 0 1rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.leader-card:hover .leader-role {
+    background: #ffffff;
+    color: #000000;
+    box-shadow: 0 0 0 2px #000000;
+}
+
+.leader-bio {
+    color: #555555;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+/* ========== NAVIGATION BUTTONS - ENHANCED ========== */
+.nav-btn {
+    background: linear-gradient(145deg, #000000, #1a1a1a);
+    color: white;
+    border: 2px solid #000000;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+}
+
+.nav-btn::before {
+    content: '';
+    position: absolute;
+    inset: -5px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #ffffff, #cccccc);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: -1;
+}
+
+.nav-btn:hover::before {
+    opacity: 1;
+}
+
+.nav-btn:hover {
+    background: #ffffff;
+    color: #000000;
+    transform: translateY(-50%) scale(1.15);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.prev-btn {
+    left: 0;
+}
+
+.next-btn {
+    right: 0;
+}
+
+/* ========== MODAL - ENHANCED ========== */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.95);
+    z-index: 9999;
+    padding: 80px 20px 20px;
+    backdrop-filter: blur(10px);
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 90%;
+    max-width: 800px;
+    border-radius: 20px;
+    animation: zoomIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.5);
+    border: 3px solid #ffffff;
+}
+
+.close {
+    position: absolute;
+    top: 30px;
+    right: 50px;
+    color: white;
+    font-size: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.close:hover {
+    color: #000000;
+    background: #ffffff;
+    transform: rotate(90deg);
+}
+
+/* ========== ANIMATIONS ========== */
+@keyframes zoomIn {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 1200px) {
+    .leaders-slider-container {
+        padding: 0 60px;
+    }
+    
+    .leader-card {
+        flex: 0 0 calc(33.333% - 1.34rem);
+    }
+}
+
+@media (max-width: 992px) {
+    .about-hero {
+        padding: 8rem 0 4rem;
+    }
+    
+    .hero-icon {
+        width: 100px;
+        height: 100px;
+        font-size: 3rem;
+    }
+    
+    .content-block {
+        padding: 2.5rem;
+    }
+    
+    .leader-card {
+        flex: 0 0 calc(50% - 1rem);
+    }
+    
+    .leader-avatar {
+        height: 250px;
+    }
+    
+    .leaders-slider-container {
+        padding: 0 50px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-hero {
+        padding: 7rem 0 3rem;
+    }
+    
+    .hero-icon {
+        width: 80px;
+        height: 80px;
+        font-size: 2.5rem;
+    }
+    
+    .about-container {
+        padding: 0 1.5rem;
+    }
+    
+    .content-block {
+        padding: 2rem;
+        margin-bottom: 2rem;
+    }
+    
+    .block-header {
+        gap: 1rem;
+    }
+    
+    .icon-badge {
+        width: 60px;
+        height: 60px;
+        font-size: 1.8rem;
+    }
+    
+    .section-header {
+        gap: 1rem;
+        margin-bottom: 3rem;
+    }
+    
+    .header-line {
+        max-width: 150px;
+    }
+    
+    .leaders-row {
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .about-hero {
+        padding: 6rem 0 3rem;
+    }
+    
+    .hero-icon {
+        width: 70px;
+        height: 70px;
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .about-container {
+        padding: 0 1rem;
+    }
+    
+    .content-block {
+        padding: 1.5rem;
+        border-radius: 15px;
+    }
+    
+    .icon-badge {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+        border-radius: 12px;
+    }
+    
+    .block-header h2 {
+        font-size: 1.5rem;
+    }
+    
+    .content-block p {
+        font-size: 1rem;
+    }
+    
+    .leaders-carousel-section {
+        padding: 3rem 0;
+    }
+    
+    .section-heading {
+        font-size: 1.5rem;
+    }
+    
+    .section-heading i {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+    }
+    
+    .leaders-slider-container {
+        padding: 0 30px;
+    }
+    
+    .leaders-row {
+        gap: 1rem;
+    }
+    
+    .leader-card {
+        flex: 0 0 100%;
+    }
+    
+    .leader-avatar {
+        height: 250px;
+    }
+    
+    .leader-content {
+        padding: 1.5rem;
+    }
+    
+    .leader-name {
+        font-size: 1.3rem;
+    }
+    
+    .leader-role {
+        font-size: 0.85rem;
+        padding: 0.5rem 1.2rem;
+    }
+    
+    .nav-btn {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .close {
+        top: 20px;
+        right: 20px;
+        font-size: 40px;
+        width: 50px;
+        height: 50px;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.8rem;
+    }
+    
+    .leader-avatar {
+        height: 200px;
+    }
+    
+    .nav-btn {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .leaders-slider-container {
+        padding: 0 20px;
+    }
+}
